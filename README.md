@@ -31,5 +31,5 @@ This project detects stress levels in real-time using your webcam and a trained 
 ## Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/YourUsername/StressMonitor.git
+git clone https://github.com/abhimishra798/StressMonitor.git
 >>>>>>> adf0c984ae8635e959613a4bc082e0912d4df4d4
