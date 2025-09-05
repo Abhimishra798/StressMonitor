@@ -1,0 +1,8 @@
+# Core packages
+tensorflow>=2.0
+opencv-python
+numpy
+
+# Optional for visualization or image processing enhancements
+matplotlib
+scipy
